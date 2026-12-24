@@ -75,7 +75,7 @@ public Plugin myinfo =
 	name			= "AntiBhopCheat",
 	author			= "BotoX, .Rushaway",
 	description		= "Detect all kinds of bhop cheats",
-	version			= "1.10.3",
+	version			= "1.10.4",
 	url				= ""
 };
 
